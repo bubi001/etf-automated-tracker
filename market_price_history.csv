@@ -1,7 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,Silver Spot,SI=F,64.6,0.06,2026-09-24,01:55:20
-,Crude Oil Spot,CL=F,91.73,0.01,2026-09-24,01:55:20
-,Gold Spot,GC=F,4308.9,-0.03,2026-09-24,02:15:41
 ,Silver Spot,SI=F,64.36,-0.08,2026-09-24,02:15:41
 ,Crude Oil Spot,CL=F,91.9,-0.02,2026-09-24,02:15:41
 ,Gold Spot,GC=F,4327.4,0.03,2026-09-24,02:43:38
@@ -1999,3 +1996,6 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,Wipro ADR,WIT,2.05,0.0,2026-12-16,22:58:23
 ,ICICI Bank ADR,IBN,36.42,-0.14,2026-12-16,22:58:23
 ,Dr. Reddy ADR,RDY,14.93,-0.13,2026-12-16,22:58:23
+,Gold Spot,GC=F,3695.5,0.04,2026-12-17,03:10:30
+,Silver Spot,SI=F,42.94,0.14,2026-12-17,03:10:30
+,Crude Oil Spot,CL=F,79.67,0.11,2026-12-17,03:10:30
