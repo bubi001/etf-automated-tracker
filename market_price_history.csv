@@ -1,9 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,Crude Oil Spot,CL=F,92.1,0.01,2026-09-24,05:56:34
-,Nifty 50 Index,^NSEI,23216.3,0.0,2026-09-24,05:56:34
-,Gold Spot,GC=F,4318.7,-0.0,2026-09-24,06:23:18
-,Silver Spot,SI=F,64.57,-0.02,2026-09-24,06:23:18
-,Crude Oil Spot,CL=F,92.0,-0.03,2026-09-24,06:23:18
 ,Nifty 50 Index,^NSEI,23202.35,0.01,2026-09-24,06:23:18
 ,Gold Spot,GC=F,4313.6,-0.0,2026-09-24,06:48:12
 ,Silver Spot,SI=F,64.49,0.08,2026-09-24,06:48:12
@@ -1999,3 +1994,8 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,Silver Spot,SI=F,42.89,0.02,2026-12-18,05:00:17
 ,Crude Oil Spot,CL=F,80.49,-0.01,2026-12-18,05:00:17
 ,Nifty 50 Index,^NSEI,25655.65,0.01,2026-12-18,05:00:17
+,Gold Spot,GC=F,3671.4,-0.0,2026-12-18,11:11:01
+,Silver Spot,SI=F,42.83,0.07,2026-12-18,11:11:01
+,Crude Oil Spot,CL=F,79.94,0.03,2026-12-18,11:11:01
+,Nifty 50 Index,^NSEI,25808.1,-0.03,2026-12-18,11:11:01
+,Reliance Industries GDR,RIGD.IL,53.7,-0.19,2026-12-18,11:11:01
