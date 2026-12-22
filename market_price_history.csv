@@ -1,8 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,Nifty 50 Index,^NSEI,23085.6,0.0,2026-09-24,09:57:46
-,Reliance Industries GDR,RIGD.IL,50.6,-0.2,2026-09-24,09:57:46
-,Gold Spot,GC=F,4287.4,0.04,2026-09-24,10:19:01
-,Silver Spot,SI=F,64.06,0.08,2026-09-24,10:19:01
 ,Crude Oil Spot,CL=F,93.69,-0.17,2026-09-24,10:19:01
 ,Nifty 50 Index,^NSEI,23063.1,0.0,2026-09-24,10:19:01
 ,Gold Spot,GC=F,4287.6,0.04,2026-09-24,10:43:30
@@ -1999,3 +1995,7 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,ICICI Bank ADR,IBN,36.69,0.0,2026-12-21,21:35:56
 ,Dr. Reddy ADR,RDY,14.61,0.0,2026-12-21,21:35:56
 ,Reliance Industries GDR,RIGD.IL,53.3,0.0,2026-12-21,21:35:56
+,Gold Spot,GC=F,3630.3,-0.02,2026-12-22,02:53:04
+,Silver Spot,SI=F,42.2,-0.09,2026-12-22,02:53:04
+,Crude Oil Spot,CL=F,81.53,-0.05,2026-12-22,02:53:04
+,Nifty 50 Index,^NSEI,25553.4,0.0,2026-12-22,02:53:04
