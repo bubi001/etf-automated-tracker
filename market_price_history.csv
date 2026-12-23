@@ -1,9 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,Gold Spot,GC=F,4313.7,-0.02,2026-09-24,13:17:35
-,Silver Spot,SI=F,63.94,-0.08,2026-09-24,13:17:35
-,Crude Oil Spot,CL=F,93.73,0.07,2026-09-24,13:17:35
-,Gold Spot,GC=F,4306.2,-0.03,2026-09-24,13:45:35
-,Silver Spot,SI=F,63.76,-0.08,2026-09-24,13:45:35
 ,Crude Oil Spot,CL=F,94.18,0.02,2026-09-24,13:45:35
 ,NASDAQ 100 Index,^NDX,30287.06,-0.02,2026-09-24,13:45:35
 ,HDFC Bank ADR,HDB,22.83,0.0,2026-09-24,13:45:35
@@ -1999,3 +1994,8 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,Silver Spot,SI=F,41.84,-0.05,2026-12-23,02:48:14
 ,Crude Oil Spot,CL=F,84.04,0.0,2026-12-23,02:48:14
 ,Nifty 50 Index,^NSEI,25445.5,0.03,2026-12-23,02:48:14
+,Gold Spot,GC=F,3620.9,-0.03,2026-12-23,09:44:57
+,Silver Spot,SI=F,41.53,-0.02,2026-12-23,09:44:57
+,Crude Oil Spot,CL=F,81.97,0.09,2026-12-23,09:44:57
+,Nifty 50 Index,^NSEI,25433.2,-0.0,2026-12-23,09:44:57
+,Reliance Industries GDR,RIGD.IL,52.6,-0.19,2026-12-23,09:44:57
