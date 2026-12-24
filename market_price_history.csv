@@ -1,9 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,HDFC Bank ADR,HDB,22.92,-0.04,2026-09-24,14:45:45
-,Infosys ADR,INFY,10.56,0.09,2026-09-24,14:45:45
-,Wipro ADR,WIT,1.66,0.0,2026-09-24,14:45:45
-,ICICI Bank ADR,IBN,27.92,-0.04,2026-09-24,14:45:45
-,Dr. Reddy ADR,RDY,12.35,0.08,2026-09-24,14:45:45
 ,Reliance Industries GDR,RIGD.IL,50.7,0.2,2026-09-24,14:45:45
 ,Gold Spot,GC=F,4284.5,-0.02,2026-09-24,15:16:57
 ,Silver Spot,SI=F,63.67,0.05,2026-09-24,15:16:57
@@ -1999,3 +1994,8 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,ICICI Bank ADR,IBN,36.82,-0.05,2026-12-23,21:52:23
 ,Gold Spot,GC=F,3638.7,-0.01,2026-12-24,02:20:28
 ,Crude Oil Spot,CL=F,81.3,0.0,2026-12-24,02:20:28
+,Gold Spot,GC=F,3657.5,0.02,2026-12-24,09:12:13
+,Silver Spot,SI=F,42.47,-0.02,2026-12-24,09:12:13
+,Crude Oil Spot,CL=F,80.84,-0.01,2026-12-24,09:12:13
+,Nifty 50 Index,^NSEI,25290.55,0.01,2026-12-24,09:12:13
+,Reliance Industries GDR,RIGD.IL,52.55,-0.1,2026-12-24,09:12:13
