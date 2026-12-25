@@ -1,5 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,Crude Oil Spot,CL=F,96.15,0.0,2026-09-24,15:57:24
 ,NASDAQ 100 Index,^NDX,30263.11,-0.01,2026-09-24,15:57:24
 ,HDFC Bank ADR,HDB,22.85,0.04,2026-09-24,15:57:24
 ,Infosys ADR,INFY,10.48,0.0,2026-09-24,15:57:24
@@ -1999,3 +1998,4 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,Wipro ADR,WIT,2.05,0.0,2026-12-24,21:37:23
 ,ICICI Bank ADR,IBN,37.04,0.0,2026-12-24,21:37:23
 ,Dr. Reddy ADR,RDY,14.66,0.0,2026-12-24,21:37:23
+,Nifty 50 Index,^NSEI,25263.65,0.03,2026-12-25,01:53:53
