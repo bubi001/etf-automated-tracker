@@ -1,8 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,Silver Spot,SI=F,63.87,-0.05,2026-09-24,17:54:44
-,Crude Oil Spot,CL=F,95.52,0.04,2026-09-24,17:54:44
-,NASDAQ 100 Index,^NDX,30388.55,-0.01,2026-09-24,17:54:44
-,HDFC Bank ADR,HDB,22.83,0.0,2026-09-24,17:54:44
 ,Infosys ADR,INFY,10.49,0.0,2026-09-24,17:54:44
 ,Dr. Reddy ADR,RDY,12.31,0.0,2026-09-24,17:54:44
 ,Gold Spot,GC=F,4296.8,0.01,2026-09-24,18:19:17
@@ -1999,3 +1995,7 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,ICICI Bank ADR,IBN,37.19,0.11,2026-12-29,22:05:52
 ,Dr. Reddy ADR,RDY,14.6,0.07,2026-12-29,22:05:52
 ,Reliance Industries GDR,RIGD.IL,52.4,0.38,2026-12-29,22:05:52
+,Gold Spot,GC=F,3561.8,-0.04,2026-12-30,02:43:51
+,Silver Spot,SI=F,41.35,-0.12,2026-12-30,02:43:51
+,Crude Oil Spot,CL=F,78.27,-0.04,2026-12-30,02:43:51
+,Reliance Industries GDR,RIGD.IL,52.3,0.19,2026-12-30,02:43:51
