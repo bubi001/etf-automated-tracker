@@ -1,6 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,Infosys ADR,INFY,10.51,0.0,2026-09-24,19:14:31
-,Wipro ADR,WIT,1.65,0.0,2026-09-24,19:14:31
 ,Dr. Reddy ADR,RDY,12.29,0.08,2026-09-24,19:14:31
 ,Gold Spot,GC=F,4304.6,-0.03,2026-09-24,19:30:56
 ,Silver Spot,SI=F,64.11,-0.02,2026-09-24,19:30:56
@@ -1999,3 +1997,5 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,Wipro ADR,WIT,2.04,-0.49,2026-12-30,22:58:37
 ,ICICI Bank ADR,IBN,36.92,0.0,2026-12-30,22:58:37
 ,Dr. Reddy ADR,RDY,14.48,0.07,2026-12-30,22:58:37
+,Nifty 50 Index,^NSEI,25258.85,-0.02,2026-12-31,11:38:35
+,Reliance Industries GDR,RIGD.IL,52.7,0.0,2026-12-31,11:38:35
