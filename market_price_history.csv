@@ -1,5 +1,4 @@
 Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
-,HDFC Bank ADR,HDB,22.83,0.0,2026-09-24,19:54:22
 ,Infosys ADR,INFY,10.55,0.0,2026-09-24,19:54:22
 ,ICICI Bank ADR,IBN,27.87,0.0,2026-09-24,19:54:22
 ,Dr. Reddy ADR,RDY,12.31,0.0,2026-09-24,19:54:22
@@ -1999,3 +1998,4 @@ Timestamp,Asset,Ticker,Price,Change_Percent,Date,Time
 ,Wipro ADR,WIT,2.04,-0.49,2027-01-01,00:42:58
 ,Dr. Reddy ADR,RDY,14.37,0.14,2027-01-01,00:42:58
 ,Nifty 50 Index,^NSEI,25309.8,0.0,2027-01-01,07:42:15
+,Nifty 50 Index,^NSEI,25293.15,0.01,2027-01-01,16:07:13
